@@ -4,6 +4,12 @@ permalink: /publications/
 author_profile: true
 ---
 
+## 2027
+
+<b>[From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming](https://arxiv.org/abs/2611.37342)</b> <br> 
+A. Ashrov, T. Yaacov, and G. Katz<br> 
+<i>2027 International Conference on Model-Based Software and Systems Engineering - accepted</i>.
+
 ## 2026
 
 <b>[Causal Explanations of Process Monitor Predictions](https://arxiv.org/abs/2608.24672)</b> <br> 
