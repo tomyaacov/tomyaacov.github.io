@@ -41,7 +41,7 @@ E. Wete, J. Greenyer, T. Yaacov, D. Kudenko, and W. Nejdl<br>
 
 <b>[Exploring and Evaluating Interplays of BPpy with Deep Reinforcement Learning and Formal Methods](https://arxiv.org/abs/2501.15480)</b> <br> 
 T. Yaacov, G. Weiss, A. Ashrov, G. Katz, and J. Zisser<br> 
-<i>Proceedings of the 20th International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE'25)</i>.
+<i>Proceedings of the 20th International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE'25)</i> - **Best Paper Award**.
 
 <b>[Adding Liveness to Behavioral Programming: Theory, Implementation, and User Study](https://link.springer.com/article/10.1007/s00766-025-00439-4)</b> <br> 
 T. Yaacov, A. Elyasaf, and G. Weiss<br> 
